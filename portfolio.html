@@ -1,0 +1,589 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Shaik Ayaan Portfolio</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial;
+}
+
+body{
+background:#0f172a;
+color:white;
+}
+
+nav{
+
+display:flex;
+justify-content:space-between;
+padding:20px 50px;
+background:#1e293b;
+
+}
+
+nav h2{
+
+color:#38bdf8;
+
+}
+
+nav a{
+
+text-decoration:none;
+color:white;
+margin-left:20px;
+
+}
+
+nav a:hover{
+
+color:#38bdf8;
+
+}
+
+.hero{
+
+text-align:center;
+padding:80px;
+
+}
+
+.hero h1{
+
+font-size:50px;
+margin-bottom:15px;
+
+}
+
+.hero h2{
+
+color:#38bdf8;
+margin-bottom:20px;
+
+}
+
+.hero p{
+
+width:80%;
+margin:auto;
+line-height:30px;
+
+}
+
+button{
+
+padding:12px 20px;
+margin-top:20px;
+border:none;
+border-radius:8px;
+background:#38bdf8;
+cursor:pointer;
+
+}
+
+button:hover{
+
+transform:scale(1.05);
+
+}
+
+section{
+
+padding:50px;
+
+}
+
+.card{
+
+background:#1e293b;
+padding:25px;
+margin-top:20px;
+border-radius:10px;
+
+}
+
+.card:hover{
+
+transform:translateY(-5px);
+
+}
+
+ul{
+
+padding-left:20px;
+
+}
+
+li{
+
+margin-top:10px;
+
+}
+
+footer{
+
+text-align:center;
+padding:20px;
+background:#1e293b;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+
+<nav>
+
+<h2>SHAIK AYAAN</h2>
+
+<div>
+
+<a href="#about">About</a>
+
+<a href="#skills">Skills</a>
+
+<a href="#projects">Projects</a>
+
+<a href="#contact">Contact</a>
+
+</div>
+
+</nav>
+
+
+
+<div class="hero">
+
+<h1>
+
+Hi, I'm Shaik Ayaan
+
+</h1>
+
+<h2>
+
+Full Stack MERN Developer
+
+</h2>
+
+<p>
+
+I build responsive web applications using React.js,
+Node.js, Express.js and MongoDB
+
+</p>
+
+<button onclick="msg()">
+
+Hire Me
+
+</button>
+
+<p id="text"></p>
+
+</div>
+
+
+
+<section id="about">
+
+<h1 style="color:#38bdf8">
+
+About Me
+
+</h1>
+
+
+<div class="card">
+
+<p>
+
+Motivated Full Stack (MERN) Developer with hands-on experience in building responsive web applications using React.js, Node.js, Express.js, and MongoDB. Skilled in frontend development, REST API integration, state management, and database operations. Experienced in developing full-stack applications, reusable components, and backend APIs through projects and internship work. Passionate about learning modern technologies and contributing to scalable software solutions.
+
+</p>
+
+</div>
+
+</section>
+
+
+
+<section id="skills">
+
+<h1 style="color:#38bdf8">
+
+Technical Skills
+
+</h1>
+
+
+<div class="card">
+
+<p>
+
+<b style="color:orange">
+
+Frontend:
+
+</b>
+
+HTML5, CSS3, JavaScript (ES6+), React.js
+
+</p>
+
+<br>
+
+
+<p>
+
+<b style="color:orange">
+
+Backend:
+
+</b>
+
+Node.js, Express.js
+
+</p>
+
+<br>
+
+
+<p>
+
+<b style="color:orange">
+
+Database:
+
+</b>
+
+MongoDB, Mongoose, SQL
+
+</p>
+
+<br>
+
+
+<p>
+
+<b style="color:orange">
+
+Tools:
+
+</b>
+
+Git, GitHub, VS Code, REST APIs
+
+</p>
+
+<br>
+
+
+<p>
+
+<b style="color:orange">
+
+Concepts:
+
+</b>
+
+State Management, Component Architecture,
+CRUD Operations, API Integration,
+Responsive Design, Debugging
+
+</p>
+
+</div>
+
+</section>
+
+
+
+
+<section id="projects">
+
+<h1 style="color:#38bdf8">
+
+Projects
+
+</h1>
+
+<div id="project"></div>
+
+</section>
+
+
+
+
+
+<section id="contact">
+
+<h1 style="color:#38bdf8">
+
+Contact
+
+</h1>
+
+
+<div class="card">
+
+<p>
+
+📧 shaikayaan726@gmail.com
+
+</p>
+
+<br>
+
+<p>
+
+📞 +91 8106525876
+
+</p>
+
+<br>
+
+<p>
+
+📍 Kazipet, Telangana
+
+</p>
+
+</div>
+
+</section>
+
+
+
+
+<footer>
+
+<p>
+
+© Shaik Ayaan
+
+</p>
+
+</footer>
+
+
+
+
+
+<script>
+
+
+function msg(){
+
+document.getElementById("text")
+.innerHTML=
+
+"Thanks for visiting my portfolio 🚀"
+
+}
+
+
+
+let p=[
+
+{
+
+type:"Major Projects",
+
+name:"User Data Management System",
+
+tech:"React.js, Node.js, Express.js, MongoDB",
+
+desc:[
+
+"Developed a full-stack application with frontend, backend and database integration",
+
+"Built REST APIs and connected MongoDB using Mongoose",
+
+"Implemented form handling and dynamic data flow"
+
+]
+
+},
+
+
+{
+
+type:"Major Projects",
+
+name:"Amazon Product Inventory System",
+
+tech:"React.js",
+
+desc:[
+
+"Implemented state management and stock tracking",
+
+"Added dynamic add/remove functionality with reusable components",
+
+"Built responsive UI with component architecture"
+
+]
+
+},
+
+
+
+{
+
+type:"Minor Projects",
+
+name:"Random User API Application",
+
+tech:"React.js, Fetch API",
+
+desc:[
+
+"Integrated external APIs to fetch and display random users dynamically",
+
+"Implemented asynchronous data handling and responsive UI rendering"
+
+]
+
+},
+
+
+
+{
+
+type:"Minor Projects",
+
+name:"QR Code Generator",
+
+tech:"HTML, CSS, JavaScript",
+
+desc:[
+
+"Built real-time QR generation using API integration",
+
+"Enabled dynamic QR generation based on user input"
+
+]
+
+}
+
+]
+
+
+
+let data=""
+
+let major=false
+
+let minor=false
+
+
+
+for(let i=0;i<p.length;i++){
+
+if(p[i].type=="Major Projects" && major==false){
+
+data+=`
+
+<h2 style="color:orange;margin-top:30px">
+
+Major Projects
+
+</h2>
+
+`
+
+major=true
+
+}
+
+
+
+if(p[i].type=="Minor Projects" && minor==false){
+
+data+=`
+
+<h2 style="color:orange;margin-top:30px">
+
+Minor Projects
+
+</h2>
+
+`
+
+minor=true
+
+}
+
+
+
+let points=""
+
+for(let j=0;j<p[i].desc.length;j++){
+
+points+=`
+
+<li>
+
+${p[i].desc[j]}
+
+</li>
+
+`
+
+}
+
+
+
+data+=`
+
+<div class="card">
+
+<h2 style="color:#38bdf8">
+
+${p[i].name}
+
+</h2>
+
+<br>
+
+<b style="color:yellow">
+
+${p[i].tech}
+
+</b>
+
+<br><br>
+
+<ul>
+
+${points}
+
+</ul>
+
+</div>
+
+`
+
+}
+
+
+document.getElementById("project")
+.innerHTML=data
+
+
+</script>
+
+
+</body>
+</html>
